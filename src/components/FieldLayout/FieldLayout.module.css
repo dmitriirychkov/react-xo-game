@@ -1,0 +1,49 @@
+.field {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 320px;
+}
+
+.cell {
+    width: 100%;
+    aspect-ratio: 1;
+    background-color: #f3f4f6;
+    border: 2px solid #d1d5db;
+    font-size: 2.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    outline: none;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.cell:hover:not(:disabled) {
+    background-color: #e5e7eb;
+}
+
+.cell:focus {
+    box-shadow: inset 0 0 0 2px #3b82f6;
+}
+
+.cell:active {
+    transform: none;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.cellX {
+    color: #2563eb;
+}
+
+.cellO {
+    color: #dc2626;
+    font-size: 3rem;
+}

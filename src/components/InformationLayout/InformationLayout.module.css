@@ -1,0 +1,16 @@
+.info {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.draw {
+    color: #4b5563;
+}
+
+.win {
+    color: #16a34a;
+}
+
+.turn {
+    color: #1f2937;
+}
